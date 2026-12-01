@@ -52,17 +52,18 @@ A console-based expense management application developed to practice object-orie
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=giancarlopittella&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=giancarlopittella\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true)" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=giancarlopittella&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=giancarlopittella&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=giancarlopittella\&layout=compact\&theme=github_dark\&hide_border=true)" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=giancarlopittella&layout=compact&theme=github_dark&hide_border=true" />
 
-\<img src="[https://streak-stats.demolab.com?user=giancarlopittella&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=giancarlopittella\&theme=github-dark-blue\&hide_border=true)" />
+<img src="https://streak-stats.demolab.com?user=giancarlopittella&theme=github-dark-blue&hide_border=true" />
 
-\</div>
+</div>
 
 ---
 
@@ -70,12 +71,20 @@ A console-based expense management application developed to practice object-orie
 
 I'm always interested in learning, connecting with other developers, and exploring new opportunities.
 
-\<p>   \<a href="[https://github.com/giancarlopittella](https://github.com/giancarlopittella)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+<a href="https://github.com/giancarlopittella">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+</p>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 *Always learning. Always building.*
 
-\</div>
+</div>
+
