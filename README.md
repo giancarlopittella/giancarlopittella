@@ -22,25 +22,23 @@ Currently developing my skills in software engineering, object-oriented programm
 
 ### Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=cs,js,python,java](https://skillicons.dev/icons?i=cs,js,python,java)" /> \</p>
+<img src="https://skillicons.dev/icons?i=cs,js,python,java" />
 
 ### Frontend
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react,vite](https://skillicons.dev/icons?i=html,css,react,vite)" /> \</p>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite" />
 
 ### Backend
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,dotnet,express](https://skillicons.dev/icons?i=nodejs,dotnet,express)" /> \</p>
+<img src="https://skillicons.dev/icons?i=nodejs,dotnet,express" />
 
 ### Databases
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mongodb,postgres](https://skillicons.dev/icons?i=mongodb,postgres)" /> \</p>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres" />
 
 ### Tools & Environment
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio](https://skillicons.dev/icons?i=git,github,vscode,visualstudio)" /> \</p>
-
----
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
 
 ## 🚀 Featured Project
 
