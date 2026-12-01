@@ -52,6 +52,12 @@ A console-based expense management application developed to practice object-orie
 
 ---
 
+## 🌎 Languages
+
+- 🇧🇷 Portuguese — Native
+- 🇺🇸 English — Advanced
+- 🇪🇸 Spanish — Advanced
+
 
 ## 📊 GitHub Statistics
 
@@ -75,9 +81,11 @@ I'm always interested in learning, connecting with other developers, and explori
 <a href="https://github.com/giancarlopittella">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="YOUR_LINKEDIN_URL">
+
+<a href="https://www.linkedin.com/in/gian-carlo-pittella-8032291b2/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
+
 </p>
 
 ---
